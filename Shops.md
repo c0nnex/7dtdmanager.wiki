@@ -26,9 +26,10 @@ will
 * Each keystone in the shop will cost 500 coins (skills will apply later)
 
 ## Interacting with the shop
-Basically there are two commands for players to interact with a shop, when they are in the area:
+Basically there are three commands for players to interact with shops:
+* /shops - will show all known shops with their location and the distance to it
 * /list [page] - will list the items the shop has in stock. Players see only the items of the current shpo, admins will see all items in all shops.
-* /buy [amount] #[itemnumber] - will buy [amount] number of [itemnumber] , if you have enough coins.
+* /buy [amount] [itemnumber] - will buy [amount] number of [itemnumber] , if you have enough coins.
 
 
 
